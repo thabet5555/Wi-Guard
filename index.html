@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WiFi Attack Detector</title>
+
+<style>
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0b1220;
+    color: #e5e7eb;
+    line-height: 1.8;
+  }
+
+  .container {
+    max-width: 900px;
+    margin: auto;
+    padding: 40px 20px;
+  }
+
+  h1 {
+    text-align: center;
+    color: #38bdf8;
+    margin-bottom: 5px;
+  }
+
+  p.subtitle {
+    text-align: center;
+    color: #94a3b8;
+    margin-top: 0;
+  }
+
+  h2 {
+    margin-top: 40px;
+    color: #60a5fa;
+    border-bottom: 1px solid #1f2a44;
+    padding-bottom: 6px;
+  }
+
+  ul {
+    margin-left: 20px;
+  }
+
+  li {
+    margin: 6px 0;
+  }
+
+  .footer {
+    text-align: center;
+    margin-top: 60px;
+    font-size: 13px;
+    color: #64748b;
+  }
+
+  a {
+    color: #38bdf8;
+    text-decoration: none;
+  }
+
+  a:hover {
+    text-decoration: underline;
+  }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>WiFi Attack Detector – Data Link Layer (Layer 2)</h1>
+<p class="subtitle">Smart Wireless Intrusion Detection System</p>
+
+<h2>نبذة عن المشروع</h2>
+<p>
+جهاز كشف هجمات الواي فاي هو جهاز محمول لمراقبة أمن الشبكات اللاسلكية واكتشاف الأنشطة المشبوهة والهجمات الشائعة في الوقت الحقيقي.
+</p>
+
+<p>
+يعتمد النظام على المتحكم ESP32-S3 المدمج مع هوائي ويعمل في وضع المراقبة اللاسلكية، مما يسمح بالتقاط وتحليل الحزم في الهواء دون الاتصال بأي راوتر.
+</p>
+
+<p>
+يركز المشروع على تحليل البيانات في طبقة ربط البيانات (Data Link Layer – Layer 2) مع تقديم تنبيهات فورية عند اكتشاف أي سلوك غير طبيعي، بالإضافة إلى إمكانية التحكم عبر تطبيق باستخدام تقنية البلوتوث.
+</p>
+
+<h2>المميزات الرئيسية</h2>
+<ul>
+<li>التقاط الحزم في الهواء دون الاتصال بأي راوتر</li>
+<li>اكتشاف السلوكيات غير الطبيعية في شبكات الواي فاي</li>
+<li>شاشة ملونة بحجم 2.8 إنش</li>
+<li>التحكم عبر تطبيق باستخدام تقنية البلوتوث</li>
+<li>تخزين التقارير في بطاقة الذاكرة (SD Card)</li>
+<li>نظام تنبيه صوتي وضوئي</li>
+<li>تصميم محمول ومدمج</li>
+</ul>
+
+<h2>الهجمات المكتشفة</h2>
+<ul>
+<li>Deauthentication Flood</li>
+<li>Beacon Flood</li>
+<li>Probe Request Flood</li>
+<li>MAC Address Spoofing</li>
+<li>Evil Twin Attack</li>
+<li>ARP Spoofing</li>
+<li>Fragmentation Attack</li>
+<li>RTS/CTS Flood</li>
+</ul>
+
+<h2>المكونات المستخدمة</h2>
+<ul>
+<li>ESP32-S3 مدمج مع هوائي واي فاي</li>
+<li>شاشة TFT بحجم 2.8 إنش</li>
+<li>أزرار تحكم</li>
+<li>جرس تنبيه وLED</li>
+<li>وحدة بطاقة ذاكرة (SD Card)</li>
+<li>هوائي WiFi</li>
+</ul>
+
+<h2>التقنيات المستخدمة</h2>
+<ul>
+<li>Arduino IDE</li>
+<li>WiFi Promiscuous Mode</li>
+<li>Bluetooth</li>
+<li>TFT_eSPI Library</li>
+<li>SD Card Storage</li>
+</ul>
+
+<h2>آلية عمل النظام</h2>
+<ul>
+<li>التقاط الحزم في الهواء</li>
+<li>تحليل البيانات اللاسلكية</li>
+<li>اكتشاف السلوكيات المشبوهة</li>
+<li>إصدار تنبيهات عند وجود هجوم</li>
+<li>حفظ تقارير الهجمات في بطاقة الذاكرة (Memory Card)</li>
+<li>عرض النتائج على الشاشة والتطبيق</li>
+</ul>
+
+<h2>الأداء</h2>
+<ul>
+<li>دقة كشف تصل إلى 90%</li>
+<li>زمن استجابة أقل من 5 ثوانٍ</li>
+<li>استهلاك طاقة منخفض</li>
+<li>مناسب للاستخدام المحمول</li>
+</ul>
+
+<h2>الاستخدامات</h2>
+<ul>
+<li>مراقبة أمن الشبكات اللاسلكية</li>
+<li>التعليم والتدريب في الأمن السيبراني</li>
+<li>حماية ومراقبة الشبكات في المؤسسات الصغيرة مثل المكاتب والمتاجر والشركات الناشئة</li>
+<li>المشاريع الأكاديمية والتعليمية</li>
+</ul>
+
+<h2>فريق العمل</h2>
+<ul>
+<li>أنس محمد علي أحمد شبيط</li>
+<li>الحسين احمد علي شمسان</li>
+<li>ثابت محمد ثابت عقيب عبد الله</li>
+<li>عبد الحق زين محمد الشرماني</li>
+<li>عبد الرحيم ياسين احمد جعاش الحاكم</li>
+</ul>
+
+<div class="footer">
+© 2026 WiFi Attack Detector – Data Link Layer (Layer 2)
+</div>
+
+</div>
+
+</body>
+</html>
